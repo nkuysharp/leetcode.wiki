@@ -1,3 +1,5 @@
+problem link: [https://leetcode.com/problems/longest-increasing-subsequence/](https://leetcode.com/problems/longest-increasing-subsequence/)
+
 # description
 
 Given an unsorted array of integers, find the length of LIS(longest increasing subsequence).
